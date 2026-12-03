@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:23:26.154403+00:00",
+  "generated_at": "2026-12-03T13:01:38.786821+00:00",
   "is_sample": false,
   "region": "eu",
   "leagues": [
@@ -26,535 +26,31 @@
   ],
   "games": [
     {
-      "id": "78e59dc78684b1b59d153bde56710ba3",
-      "league_key": "soccer_brazil_campeonato",
-      "league_name": "Brasileirão Série A",
-      "commence_time": "2026-12-03T00:30:00Z",
-      "home_team": "Bahia",
-      "away_team": "Atletico Mineiro",
-      "bookmaker_count": 23,
+      "id": "0c1ccc010b185ada698661a21316696c",
+      "league_key": "soccer_epl",
+      "league_name": "Premier League",
+      "commence_time": "2026-12-03T20:00:00Z",
+      "home_team": "Tottenham Hotspur",
+      "away_team": "Fulham",
+      "bookmaker_count": 24,
       "markets": {
         "h2h": [
           {
-            "name": "Atletico Mineiro",
+            "name": "Fulham",
             "type": "away",
-            "avg_price": 3.71,
-            "implied_pct": 25.1
+            "avg_price": 4.63,
+            "implied_pct": 20.5
           },
           {
-            "name": "Bahia",
+            "name": "Tottenham Hotspur",
             "type": "home",
-            "avg_price": 1.83,
-            "implied_pct": 50.7
-          },
-          {
-            "name": "Empate",
-            "type": "draw",
-            "avg_price": 3.85,
-            "implied_pct": 24.2
-          }
-        ],
-        "totals": [
-          {
-            "name": "Mais de 2.5 gols",
-            "type": "over",
-            "point": 2.5,
-            "avg_price": 1.54,
-            "implied_pct": 20.3
-          },
-          {
-            "name": "Menos de 2.5 gols",
-            "type": "under",
-            "point": 2.5,
-            "avg_price": 2.32,
-            "implied_pct": 13.5
-          },
-          {
-            "name": "Mais de 3.5 gols",
-            "type": "over",
-            "point": 3.5,
-            "avg_price": 2.37,
-            "implied_pct": 13.2
-          },
-          {
-            "name": "Menos de 3.5 gols",
-            "type": "under",
-            "point": 3.5,
-            "avg_price": 1.57,
-            "implied_pct": 19.9
-          },
-          {
-            "name": "Mais de 3.0 gols",
-            "type": "over",
-            "point": 3.0,
-            "avg_price": 1.87,
-            "implied_pct": 16.7
-          },
-          {
-            "name": "Menos de 3.0 gols",
-            "type": "under",
-            "point": 3.0,
-            "avg_price": 1.91,
-            "implied_pct": 16.3
-          }
-        ],
-        "btts": []
-      }
-    },
-    {
-      "id": "cb5725273f12840cd6f8ecc7ac1db23b",
-      "league_key": "soccer_brazil_campeonato",
-      "league_name": "Brasileirão Série A",
-      "commence_time": "2026-12-03T00:30:00Z",
-      "home_team": "Atletico Paranaense",
-      "away_team": "Sao Paulo",
-      "bookmaker_count": 21,
-      "markets": {
-        "h2h": [
-          {
-            "name": "Atletico Paranaense",
-            "type": "home",
-            "avg_price": 1.49,
-            "implied_pct": 62.6
-          },
-          {
-            "name": "Sao Paulo",
-            "type": "away",
-            "avg_price": 6.36,
-            "implied_pct": 14.7
-          },
-          {
-            "name": "Empate",
-            "type": "draw",
-            "avg_price": 4.11,
-            "implied_pct": 22.7
-          }
-        ],
-        "totals": [
-          {
-            "name": "Mais de 2.5 gols",
-            "type": "over",
-            "point": 2.5,
-            "avg_price": 1.88,
-            "implied_pct": 50.0
-          },
-          {
-            "name": "Menos de 2.5 gols",
-            "type": "under",
-            "point": 2.5,
-            "avg_price": 1.88,
-            "implied_pct": 50.0
-          }
-        ],
-        "btts": []
-      }
-    },
-    {
-      "id": "daee481cabfc5ccc30c777d18e2bda08",
-      "league_key": "soccer_brazil_campeonato",
-      "league_name": "Brasileirão Série A",
-      "commence_time": "2026-12-03T00:30:00Z",
-      "home_team": "Santos",
-      "away_team": "Botafogo",
-      "bookmaker_count": 23,
-      "markets": {
-        "h2h": [
-          {
-            "name": "Botafogo",
-            "type": "away",
-            "avg_price": 4.14,
-            "implied_pct": 22.5
-          },
-          {
-            "name": "Santos",
-            "type": "home",
-            "avg_price": 1.72,
+            "avg_price": 1.76,
             "implied_pct": 54.1
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 3.99,
-            "implied_pct": 23.4
-          }
-        ],
-        "totals": [
-          {
-            "name": "Mais de 3.5 gols",
-            "type": "over",
-            "point": 3.5,
-            "avg_price": 2.25,
-            "implied_pct": 13.9
-          },
-          {
-            "name": "Menos de 3.5 gols",
-            "type": "under",
-            "point": 3.5,
-            "avg_price": 1.59,
-            "implied_pct": 19.6
-          },
-          {
-            "name": "Mais de 2.5 gols",
-            "type": "over",
-            "point": 2.5,
-            "avg_price": 1.48,
-            "implied_pct": 21.1
-          },
-          {
-            "name": "Menos de 2.5 gols",
-            "type": "under",
-            "point": 2.5,
-            "avg_price": 2.52,
-            "implied_pct": 12.4
-          },
-          {
-            "name": "Mais de 3.0 gols",
-            "type": "over",
-            "point": 3.0,
-            "avg_price": 1.82,
-            "implied_pct": 17.2
-          },
-          {
-            "name": "Menos de 3.0 gols",
-            "type": "under",
-            "point": 3.0,
-            "avg_price": 1.97,
-            "implied_pct": 15.9
-          }
-        ],
-        "btts": []
-      }
-    },
-    {
-      "id": "165493c8f1e4f0499e1e4ce2586cdd08",
-      "league_key": "soccer_brazil_campeonato",
-      "league_name": "Brasileirão Série A",
-      "commence_time": "2026-12-03T00:30:00Z",
-      "home_team": "Bragantino-SP",
-      "away_team": "Fluminense",
-      "bookmaker_count": 23,
-      "markets": {
-        "h2h": [
-          {
-            "name": "Bragantino-SP",
-            "type": "home",
-            "avg_price": 1.6,
-            "implied_pct": 58.1
-          },
-          {
-            "name": "Fluminense",
-            "type": "away",
-            "avg_price": 4.85,
-            "implied_pct": 19.1
-          },
-          {
-            "name": "Empate",
-            "type": "draw",
-            "avg_price": 4.08,
-            "implied_pct": 22.8
-          }
-        ],
-        "totals": [
-          {
-            "name": "Mais de 2.5 gols",
-            "type": "over",
-            "point": 2.5,
-            "avg_price": 1.6,
-            "implied_pct": 29.3
-          },
-          {
-            "name": "Menos de 2.5 gols",
-            "type": "under",
-            "point": 2.5,
-            "avg_price": 2.23,
-            "implied_pct": 21.0
-          },
-          {
-            "name": "Mais de 3.0 gols",
-            "type": "over",
-            "point": 3.0,
-            "avg_price": 2.06,
-            "implied_pct": 22.8
-          },
-          {
-            "name": "Menos de 3.0 gols",
-            "type": "under",
-            "point": 3.0,
-            "avg_price": 1.75,
-            "implied_pct": 26.9
-          }
-        ],
-        "btts": []
-      }
-    },
-    {
-      "id": "b7cfd6b3b43668980874ccc787032ae2",
-      "league_key": "soccer_brazil_campeonato",
-      "league_name": "Brasileirão Série A",
-      "commence_time": "2026-12-03T00:30:00Z",
-      "home_team": "Flamengo",
-      "away_team": "Chapecoense",
-      "bookmaker_count": 23,
-      "markets": {
-        "h2h": [
-          {
-            "name": "Chapecoense",
-            "type": "away",
-            "avg_price": 20.61,
-            "implied_pct": 4.5
-          },
-          {
-            "name": "Flamengo",
-            "type": "home",
-            "avg_price": 1.07,
-            "implied_pct": 87.3
-          },
-          {
-            "name": "Empate",
-            "type": "draw",
-            "avg_price": 11.46,
-            "implied_pct": 8.2
-          }
-        ],
-        "totals": [
-          {
-            "name": "Mais de 4.5 gols",
-            "type": "over",
-            "point": 4.5,
-            "avg_price": 2.21,
-            "implied_pct": 10.7
-          },
-          {
-            "name": "Menos de 4.5 gols",
-            "type": "under",
-            "point": 4.5,
-            "avg_price": 1.6,
-            "implied_pct": 14.8
-          },
-          {
-            "name": "Mais de 2.5 gols",
-            "type": "over",
-            "point": 2.5,
-            "avg_price": 1.19,
-            "implied_pct": 19.9
-          },
-          {
-            "name": "Menos de 2.5 gols",
-            "type": "under",
-            "point": 2.5,
-            "avg_price": 4.28,
-            "implied_pct": 5.5
-          },
-          {
-            "name": "Mais de 4.0 gols",
-            "type": "over",
-            "point": 4.0,
-            "avg_price": 1.89,
-            "implied_pct": 12.5
-          },
-          {
-            "name": "Menos de 4.0 gols",
-            "type": "under",
-            "point": 4.0,
-            "avg_price": 1.88,
-            "implied_pct": 12.6
-          },
-          {
-            "name": "Mais de 3.5 gols",
-            "type": "over",
-            "point": 3.5,
-            "avg_price": 1.66,
-            "implied_pct": 14.3
-          },
-          {
-            "name": "Menos de 3.5 gols",
-            "type": "under",
-            "point": 3.5,
-            "avg_price": 2.46,
-            "implied_pct": 9.6
-          }
-        ],
-        "btts": []
-      }
-    },
-    {
-      "id": "6e655b12fa409ea135d7e114cd7aec55",
-      "league_key": "soccer_brazil_campeonato",
-      "league_name": "Brasileirão Série A",
-      "commence_time": "2026-12-03T00:30:00Z",
-      "home_team": "Remo",
-      "away_team": "Corinthians",
-      "bookmaker_count": 23,
-      "markets": {
-        "h2h": [
-          {
-            "name": "Corinthians",
-            "type": "away",
-            "avg_price": 1.71,
-            "implied_pct": 54.4
-          },
-          {
-            "name": "Remo",
-            "type": "home",
-            "avg_price": 4.84,
-            "implied_pct": 19.2
-          },
-          {
-            "name": "Empate",
-            "type": "draw",
-            "avg_price": 3.53,
-            "implied_pct": 26.4
-          }
-        ],
-        "totals": [
-          {
-            "name": "Mais de 2.5 gols",
-            "type": "over",
-            "point": 2.5,
-            "avg_price": 2.02,
-            "implied_pct": 23.4
-          },
-          {
-            "name": "Menos de 2.5 gols",
-            "type": "under",
-            "point": 2.5,
-            "avg_price": 1.74,
-            "implied_pct": 27.1
-          },
-          {
-            "name": "Mais de 2.25 gols",
-            "type": "over",
-            "point": 2.25,
-            "avg_price": 1.88,
-            "implied_pct": 25.1
-          },
-          {
-            "name": "Menos de 2.25 gols",
-            "type": "under",
-            "point": 2.25,
-            "avg_price": 1.93,
-            "implied_pct": 24.4
-          }
-        ],
-        "btts": []
-      }
-    },
-    {
-      "id": "2feedbf9bb8b37087910d1a2b6037955",
-      "league_key": "soccer_brazil_campeonato",
-      "league_name": "Brasileirão Série A",
-      "commence_time": "2026-12-03T00:30:00Z",
-      "home_team": "Palmeiras",
-      "away_team": "Coritiba",
-      "bookmaker_count": 19,
-      "markets": {
-        "h2h": [
-          {
-            "name": "Coritiba",
-            "type": "away",
-            "avg_price": 2.22,
-            "implied_pct": 42.0
-          },
-          {
-            "name": "Palmeiras",
-            "type": "home",
-            "avg_price": 2.91,
-            "implied_pct": 32.1
-          },
-          {
-            "name": "Empate",
-            "type": "draw",
-            "avg_price": 3.59,
-            "implied_pct": 25.9
-          }
-        ],
-        "totals": [
-          {
-            "name": "Mais de 2.5 gols",
-            "type": "over",
-            "point": 2.5,
-            "avg_price": 1.63,
-            "implied_pct": 14.5
-          },
-          {
-            "name": "Menos de 2.5 gols",
-            "type": "under",
-            "point": 2.5,
-            "avg_price": 2.21,
-            "implied_pct": 10.6
-          },
-          {
-            "name": "Mais de 3.0 gols",
-            "type": "over",
-            "point": 3.0,
-            "avg_price": 2.05,
-            "implied_pct": 11.5
-          },
-          {
-            "name": "Menos de 3.0 gols",
-            "type": "under",
-            "point": 3.0,
-            "avg_price": 1.74,
-            "implied_pct": 13.5
-          },
-          {
-            "name": "Mais de 3.5 gols",
-            "type": "over",
-            "point": 3.5,
-            "avg_price": 2.53,
-            "implied_pct": 9.3
-          },
-          {
-            "name": "Menos de 3.5 gols",
-            "type": "under",
-            "point": 3.5,
-            "avg_price": 1.48,
-            "implied_pct": 15.9
-          },
-          {
-            "name": "Mais de 2.75 gols",
-            "type": "over",
-            "point": 2.75,
-            "avg_price": 1.82,
-            "implied_pct": 12.9
-          },
-          {
-            "name": "Menos de 2.75 gols",
-            "type": "under",
-            "point": 2.75,
-            "avg_price": 1.99,
-            "implied_pct": 11.8
-          }
-        ],
-        "btts": []
-      }
-    },
-    {
-      "id": "cc7fce6d5621c8f33842c205d48da2ae",
-      "league_key": "soccer_brazil_campeonato",
-      "league_name": "Brasileirão Série A",
-      "commence_time": "2026-12-03T00:30:00Z",
-      "home_team": "Cruzeiro",
-      "away_team": "Internacional",
-      "bookmaker_count": 23,
-      "markets": {
-        "h2h": [
-          {
-            "name": "Cruzeiro",
-            "type": "home",
-            "avg_price": 2.1,
-            "implied_pct": 44.3
-          },
-          {
-            "name": "Internacional",
-            "type": "away",
-            "avg_price": 3.07,
-            "implied_pct": 30.2
-          },
-          {
-            "name": "Empate",
-            "type": "draw",
-            "avg_price": 3.66,
+            "avg_price": 3.74,
             "implied_pct": 25.4
           }
         ],
@@ -563,851 +59,29 @@
             "name": "Mais de 2.5 gols",
             "type": "over",
             "point": 2.5,
-            "avg_price": 1.54,
-            "implied_pct": 20.4
+            "avg_price": 1.88,
+            "implied_pct": 25.3
           },
           {
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 2.34,
-            "implied_pct": 13.4
-          },
-          {
-            "name": "Mais de 3.5 gols",
-            "type": "over",
-            "point": 3.5,
-            "avg_price": 2.34,
-            "implied_pct": 13.4
-          },
-          {
-            "name": "Menos de 3.5 gols",
-            "type": "under",
-            "point": 3.5,
-            "avg_price": 1.58,
-            "implied_pct": 19.8
-          },
-          {
-            "name": "Mais de 3.0 gols",
-            "type": "over",
-            "point": 3.0,
-            "avg_price": 1.86,
-            "implied_pct": 16.8
-          },
-          {
-            "name": "Menos de 3.0 gols",
-            "type": "under",
-            "point": 3.0,
             "avg_price": 1.92,
-            "implied_pct": 16.3
-          }
-        ],
-        "btts": []
-      }
-    },
-    {
-      "id": "6d6c976ccb5f9c3e83ca1d91fca1ac17",
-      "league_key": "soccer_brazil_campeonato",
-      "league_name": "Brasileirão Série A",
-      "commence_time": "2026-12-03T00:30:00Z",
-      "home_team": "Grêmio",
-      "away_team": "Mirassol",
-      "bookmaker_count": 22,
-      "markets": {
-        "h2h": [
-          {
-            "name": "Grêmio",
-            "type": "home",
-            "avg_price": 1.8,
-            "implied_pct": 51.6
-          },
-          {
-            "name": "Mirassol",
-            "type": "away",
-            "avg_price": 4.22,
-            "implied_pct": 22.1
-          },
-          {
-            "name": "Empate",
-            "type": "draw",
-            "avg_price": 3.54,
-            "implied_pct": 26.3
-          }
-        ],
-        "totals": [
-          {
-            "name": "Mais de 2.5 gols",
-            "type": "over",
-            "point": 2.5,
-            "avg_price": 1.95,
-            "implied_pct": 24.3
-          },
-          {
-            "name": "Menos de 2.5 gols",
-            "type": "under",
-            "point": 2.5,
-            "avg_price": 1.8,
-            "implied_pct": 26.4
-          },
-          {
-            "name": "Mais de 2.25 gols",
-            "type": "over",
-            "point": 2.25,
-            "avg_price": 1.82,
-            "implied_pct": 26.0
-          },
-          {
-            "name": "Menos de 2.25 gols",
-            "type": "under",
-            "point": 2.25,
-            "avg_price": 2.03,
-            "implied_pct": 23.3
-          }
-        ],
-        "btts": []
-      }
-    },
-    {
-      "id": "f4e844987778d578b937092566e91229",
-      "league_key": "soccer_brazil_campeonato",
-      "league_name": "Brasileirão Série A",
-      "commence_time": "2026-12-03T00:30:00Z",
-      "home_team": "Vasco da Gama",
-      "away_team": "Vitoria",
-      "bookmaker_count": 23,
-      "markets": {
-        "h2h": [
-          {
-            "name": "Vasco da Gama",
-            "type": "home",
-            "avg_price": 1.43,
-            "implied_pct": 64.8
-          },
-          {
-            "name": "Vitoria",
-            "type": "away",
-            "avg_price": 6.33,
-            "implied_pct": 14.7
-          },
-          {
-            "name": "Empate",
-            "type": "draw",
-            "avg_price": 4.51,
-            "implied_pct": 20.6
-          }
-        ],
-        "totals": [
-          {
-            "name": "Mais de 2.5 gols",
-            "type": "over",
-            "point": 2.5,
-            "avg_price": 1.62,
-            "implied_pct": 19.4
-          },
-          {
-            "name": "Menos de 2.5 gols",
-            "type": "under",
-            "point": 2.5,
-            "avg_price": 2.2,
-            "implied_pct": 14.3
-          },
-          {
-            "name": "Mais de 3.0 gols",
-            "type": "over",
-            "point": 3.0,
-            "avg_price": 2.11,
-            "implied_pct": 14.9
-          },
-          {
-            "name": "Menos de 3.0 gols",
-            "type": "under",
-            "point": 3.0,
-            "avg_price": 1.7,
-            "implied_pct": 18.5
-          },
-          {
-            "name": "Mais de 2.75 gols",
-            "type": "over",
-            "point": 2.75,
-            "avg_price": 1.84,
-            "implied_pct": 17.1
-          },
-          {
-            "name": "Menos de 2.75 gols",
-            "type": "under",
-            "point": 2.75,
-            "avg_price": 2.0,
-            "implied_pct": 15.7
-          }
-        ],
-        "btts": []
-      }
-    },
-    {
-      "id": "836ad618789e171f7357649ce8e62b49",
-      "league_key": "soccer_epl",
-      "league_name": "Premier League",
-      "commence_time": "2026-12-02T19:30:00Z",
-      "home_team": "Chelsea",
-      "away_team": "Crystal Palace",
-      "bookmaker_count": 25,
-      "markets": {
-        "h2h": [
-          {
-            "name": "Chelsea",
-            "type": "home",
-            "avg_price": 1.58,
-            "implied_pct": 59.9
-          },
-          {
-            "name": "Crystal Palace",
-            "type": "away",
-            "avg_price": 5.06,
-            "implied_pct": 18.7
-          },
-          {
-            "name": "Empate",
-            "type": "draw",
-            "avg_price": 4.45,
-            "implied_pct": 21.3
-          }
-        ],
-        "totals": [
-          {
-            "name": "Mais de 3.5 gols",
-            "type": "over",
-            "point": 3.5,
-            "avg_price": 2.24,
-            "implied_pct": 10.7
-          },
-          {
-            "name": "Menos de 3.5 gols",
-            "type": "under",
-            "point": 3.5,
-            "avg_price": 1.64,
-            "implied_pct": 14.6
-          },
-          {
-            "name": "Mais de 2.5 gols",
-            "type": "over",
-            "point": 2.5,
-            "avg_price": 1.48,
-            "implied_pct": 16.1
-          },
-          {
-            "name": "Menos de 2.5 gols",
-            "type": "under",
-            "point": 2.5,
-            "avg_price": 2.6,
-            "implied_pct": 9.2
-          },
-          {
-            "name": "Mais de 3.25 gols",
-            "type": "over",
-            "point": 3.25,
-            "avg_price": 2.06,
-            "implied_pct": 11.6
-          },
-          {
-            "name": "Menos de 3.25 gols",
-            "type": "under",
-            "point": 3.25,
-            "avg_price": 1.81,
-            "implied_pct": 13.2
-          },
-          {
-            "name": "Mais de 3.0 gols",
-            "type": "over",
-            "point": 3.0,
-            "avg_price": 1.79,
-            "implied_pct": 13.3
-          },
-          {
-            "name": "Menos de 3.0 gols",
-            "type": "under",
-            "point": 3.0,
-            "avg_price": 2.08,
-            "implied_pct": 11.4
-          }
-        ],
-        "btts": []
-      }
-    },
-    {
-      "id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
-      "league_key": "soccer_epl",
-      "league_name": "Premier League",
-      "commence_time": "2026-12-02T19:30:00Z",
-      "home_team": "Hull City",
-      "away_team": "Nottingham Forest",
-      "bookmaker_count": 25,
-      "markets": {
-        "h2h": [
-          {
-            "name": "Hull City",
-            "type": "home",
-            "avg_price": 3.85,
-            "implied_pct": 24.6
-          },
-          {
-            "name": "Nottingham Forest",
-            "type": "away",
-            "avg_price": 1.96,
-            "implied_pct": 48.4
-          },
-          {
-            "name": "Empate",
-            "type": "draw",
-            "avg_price": 3.51,
-            "implied_pct": 27.0
-          }
-        ],
-        "totals": [
-          {
-            "name": "Mais de 2.5 gols",
-            "type": "over",
-            "point": 2.5,
-            "avg_price": 1.97,
-            "implied_pct": 24.2
-          },
-          {
-            "name": "Menos de 2.5 gols",
-            "type": "under",
-            "point": 2.5,
-            "avg_price": 1.84,
-            "implied_pct": 25.8
-          },
-          {
-            "name": "Mais de 2.25 gols",
-            "type": "over",
-            "point": 2.25,
-            "avg_price": 1.71,
-            "implied_pct": 27.8
-          },
-          {
-            "name": "Menos de 2.25 gols",
-            "type": "under",
-            "point": 2.25,
-            "avg_price": 2.15,
-            "implied_pct": 22.1
-          }
-        ],
-        "btts": []
-      }
-    },
-    {
-      "id": "10abd18165c999264777913e42c9f96c",
-      "league_key": "soccer_epl",
-      "league_name": "Premier League",
-      "commence_time": "2026-12-02T19:30:00Z",
-      "home_team": "Manchester City",
-      "away_team": "Leeds United",
-      "bookmaker_count": 25,
-      "markets": {
-        "h2h": [
-          {
-            "name": "Leeds United",
-            "type": "away",
-            "avg_price": 4.83,
-            "implied_pct": 19.6
-          },
-          {
-            "name": "Manchester City",
-            "type": "home",
-            "avg_price": 1.66,
-            "implied_pct": 57.4
-          },
-          {
-            "name": "Empate",
-            "type": "draw",
-            "avg_price": 4.13,
-            "implied_pct": 23.0
-          }
-        ],
-        "totals": [
-          {
-            "name": "Mais de 2.5 gols",
-            "type": "over",
-            "point": 2.5,
-            "avg_price": 1.61,
-            "implied_pct": 19.8
-          },
-          {
-            "name": "Menos de 2.5 gols",
-            "type": "under",
-            "point": 2.5,
-            "avg_price": 2.28,
-            "implied_pct": 14.0
-          },
-          {
-            "name": "Mais de 3.0 gols",
-            "type": "over",
-            "point": 3.0,
-            "avg_price": 2.09,
-            "implied_pct": 15.3
-          },
-          {
-            "name": "Menos de 3.0 gols",
-            "type": "under",
-            "point": 3.0,
-            "avg_price": 1.81,
-            "implied_pct": 17.6
-          },
-          {
-            "name": "Mais de 2.75 gols",
-            "type": "over",
-            "point": 2.75,
-            "avg_price": 1.78,
-            "implied_pct": 17.9
-          },
-          {
-            "name": "Menos de 2.75 gols",
-            "type": "under",
-            "point": 2.75,
-            "avg_price": 2.07,
-            "implied_pct": 15.4
-          }
-        ],
-        "btts": []
-      }
-    },
-    {
-      "id": "9629fcc970336d106d144eaa25cec853",
-      "league_key": "soccer_epl",
-      "league_name": "Premier League",
-      "commence_time": "2026-12-02T19:30:00Z",
-      "home_team": "Liverpool",
-      "away_team": "Sunderland",
-      "bookmaker_count": 25,
-      "markets": {
-        "h2h": [
-          {
-            "name": "Liverpool",
-            "type": "home",
-            "avg_price": 1.28,
-            "implied_pct": 73.8
-          },
-          {
-            "name": "Sunderland",
-            "type": "away",
-            "avg_price": 9.9,
-            "implied_pct": 9.6
-          },
-          {
-            "name": "Empate",
-            "type": "draw",
-            "avg_price": 5.69,
-            "implied_pct": 16.6
-          }
-        ],
-        "totals": [
-          {
-            "name": "Mais de 2.5 gols",
-            "type": "over",
-            "point": 2.5,
-            "avg_price": 1.56,
-            "implied_pct": 15.3
-          },
-          {
-            "name": "Menos de 2.5 gols",
-            "type": "under",
-            "point": 2.5,
-            "avg_price": 2.37,
-            "implied_pct": 10.0
-          },
-          {
-            "name": "Mais de 3.5 gols",
-            "type": "over",
-            "point": 3.5,
-            "avg_price": 2.36,
-            "implied_pct": 10.1
-          },
-          {
-            "name": "Menos de 3.5 gols",
-            "type": "under",
-            "point": 3.5,
-            "avg_price": 1.58,
-            "implied_pct": 15.1
-          },
-          {
-            "name": "Mais de 3.0 gols",
-            "type": "over",
-            "point": 3.0,
-            "avg_price": 1.97,
-            "implied_pct": 12.1
-          },
-          {
-            "name": "Menos de 3.0 gols",
-            "type": "under",
-            "point": 3.0,
-            "avg_price": 1.89,
-            "implied_pct": 12.6
-          },
-          {
-            "name": "Mais de 2.75 gols",
-            "type": "over",
-            "point": 2.75,
-            "avg_price": 1.74,
-            "implied_pct": 13.7
-          },
-          {
-            "name": "Menos de 2.75 gols",
-            "type": "under",
-            "point": 2.75,
-            "avg_price": 2.11,
-            "implied_pct": 11.3
-          }
-        ],
-        "btts": []
-      }
-    },
-    {
-      "id": "5f5235df01a384e23ff224101ff175e1",
-      "league_key": "soccer_epl",
-      "league_name": "Premier League",
-      "commence_time": "2026-12-02T20:15:00Z",
-      "home_team": "Brentford",
-      "away_team": "Arsenal",
-      "bookmaker_count": 25,
-      "markets": {
-        "h2h": [
-          {
-            "name": "Arsenal",
-            "type": "away",
-            "avg_price": 1.94,
-            "implied_pct": 48.9
-          },
-          {
-            "name": "Brentford",
-            "type": "home",
-            "avg_price": 3.79,
-            "implied_pct": 25.0
-          },
-          {
-            "name": "Empate",
-            "type": "draw",
-            "avg_price": 3.62,
-            "implied_pct": 26.1
-          }
-        ],
-        "totals": [
-          {
-            "name": "Mais de 2.5 gols",
-            "type": "over",
-            "point": 2.5,
-            "avg_price": 1.78,
-            "implied_pct": 26.8
-          },
-          {
-            "name": "Menos de 2.5 gols",
-            "type": "under",
-            "point": 2.5,
-            "avg_price": 2.01,
-            "implied_pct": 23.7
-          },
-          {
-            "name": "Mais de 2.75 gols",
-            "type": "over",
-            "point": 2.75,
-            "avg_price": 2.08,
-            "implied_pct": 23.0
-          },
-          {
-            "name": "Menos de 2.75 gols",
-            "type": "under",
-            "point": 2.75,
-            "avg_price": 1.8,
-            "implied_pct": 26.5
-          }
-        ],
-        "btts": []
-      }
-    },
-    {
-      "id": "2198fb9aab762e9e1c8c6af4113a1d31",
-      "league_key": "soccer_epl",
-      "league_name": "Premier League",
-      "commence_time": "2026-12-02T20:15:00Z",
-      "home_team": "Aston Villa",
-      "away_team": "Everton",
-      "bookmaker_count": 25,
-      "markets": {
-        "h2h": [
-          {
-            "name": "Aston Villa",
-            "type": "home",
-            "avg_price": 1.93,
-            "implied_pct": 49.0
-          },
-          {
-            "name": "Everton",
-            "type": "away",
-            "avg_price": 3.78,
-            "implied_pct": 25.1
-          },
-          {
-            "name": "Empate",
-            "type": "draw",
-            "avg_price": 3.64,
-            "implied_pct": 26.0
-          }
-        ],
-        "totals": [
-          {
-            "name": "Mais de 2.5 gols",
-            "type": "over",
-            "point": 2.5,
-            "avg_price": 1.76,
-            "implied_pct": 27.2
-          },
-          {
-            "name": "Menos de 2.5 gols",
-            "type": "under",
-            "point": 2.5,
-            "avg_price": 2.05,
-            "implied_pct": 23.3
-          },
-          {
-            "name": "Mais de 2.75 gols",
-            "type": "over",
-            "point": 2.75,
-            "avg_price": 2.01,
-            "implied_pct": 23.7
-          },
-          {
-            "name": "Menos de 2.75 gols",
-            "type": "under",
-            "point": 2.75,
-            "avg_price": 1.85,
-            "implied_pct": 25.8
-          }
-        ],
-        "btts": []
-      }
-    },
-    {
-      "id": "28546d4aefd5efb320c2d2ceee11b66d",
-      "league_key": "soccer_epl",
-      "league_name": "Premier League",
-      "commence_time": "2026-12-02T20:15:00Z",
-      "home_team": "Bournemouth",
-      "away_team": "Brighton and Hove Albion",
-      "bookmaker_count": 25,
-      "markets": {
-        "h2h": [
-          {
-            "name": "Bournemouth",
-            "type": "home",
-            "avg_price": 2.14,
-            "implied_pct": 44.2
-          },
-          {
-            "name": "Brighton and Hove Albion",
-            "type": "away",
-            "avg_price": 3.22,
-            "implied_pct": 29.4
-          },
-          {
-            "name": "Empate",
-            "type": "draw",
-            "avg_price": 3.58,
-            "implied_pct": 26.5
-          }
-        ],
-        "totals": [
-          {
-            "name": "Mais de 2.5 gols",
-            "type": "over",
-            "point": 2.5,
-            "avg_price": 1.68,
-            "implied_pct": 19.1
-          },
-          {
-            "name": "Menos de 2.5 gols",
-            "type": "under",
-            "point": 2.5,
-            "avg_price": 2.17,
-            "implied_pct": 14.7
-          },
-          {
-            "name": "Mais de 2.75 gols",
-            "type": "over",
-            "point": 2.75,
-            "avg_price": 1.9,
-            "implied_pct": 16.8
-          },
-          {
-            "name": "Menos de 2.75 gols",
-            "type": "under",
-            "point": 2.75,
-            "avg_price": 1.96,
-            "implied_pct": 16.3
-          },
-          {
-            "name": "Mais de 3.0 gols",
-            "type": "over",
-            "point": 3.0,
-            "avg_price": 2.12,
-            "implied_pct": 15.1
-          },
-          {
-            "name": "Menos de 3.0 gols",
-            "type": "under",
-            "point": 3.0,
-            "avg_price": 1.78,
-            "implied_pct": 18.0
-          }
-        ],
-        "btts": []
-      }
-    },
-    {
-      "id": "0c405290d0f977236962e55ba90c2c04",
-      "league_key": "soccer_epl",
-      "league_name": "Premier League",
-      "commence_time": "2026-12-02T20:15:00Z",
-      "home_team": "Newcastle United",
-      "away_team": "Manchester United",
-      "bookmaker_count": 25,
-      "markets": {
-        "h2h": [
-          {
-            "name": "Manchester United",
-            "type": "away",
-            "avg_price": 2.7,
-            "implied_pct": 35.1
-          },
-          {
-            "name": "Newcastle United",
-            "type": "home",
-            "avg_price": 2.38,
-            "implied_pct": 39.7
-          },
-          {
-            "name": "Empate",
-            "type": "draw",
-            "avg_price": 3.77,
-            "implied_pct": 25.2
-          }
-        ],
-        "totals": [
-          {
-            "name": "Mais de 3.5 gols",
-            "type": "over",
-            "point": 3.5,
-            "avg_price": 2.2,
-            "implied_pct": 10.8
-          },
-          {
-            "name": "Menos de 3.5 gols",
-            "type": "under",
-            "point": 3.5,
-            "avg_price": 1.64,
-            "implied_pct": 14.5
-          },
-          {
-            "name": "Mais de 2.5 gols",
-            "type": "over",
-            "point": 2.5,
-            "avg_price": 1.48,
-            "implied_pct": 16.2
-          },
-          {
-            "name": "Menos de 2.5 gols",
-            "type": "under",
-            "point": 2.5,
-            "avg_price": 2.63,
-            "implied_pct": 9.1
-          },
-          {
-            "name": "Mais de 3.25 gols",
-            "type": "over",
-            "point": 3.25,
-            "avg_price": 2.02,
-            "implied_pct": 11.8
-          },
-          {
-            "name": "Menos de 3.25 gols",
-            "type": "under",
-            "point": 3.25,
-            "avg_price": 1.85,
-            "implied_pct": 12.9
-          },
-          {
-            "name": "Mais de 3.0 gols",
-            "type": "over",
-            "point": 3.0,
-            "avg_price": 1.74,
-            "implied_pct": 13.7
-          },
-          {
-            "name": "Menos de 3.0 gols",
-            "type": "under",
-            "point": 3.0,
-            "avg_price": 2.17,
-            "implied_pct": 11.0
-          }
-        ],
-        "btts": []
-      }
-    },
-    {
-      "id": "0c1ccc010b185ada698661a21316696c",
-      "league_key": "soccer_epl",
-      "league_name": "Premier League",
-      "commence_time": "2026-12-03T20:00:00Z",
-      "home_team": "Tottenham Hotspur",
-      "away_team": "Fulham",
-      "bookmaker_count": 25,
-      "markets": {
-        "h2h": [
-          {
-            "name": "Fulham",
-            "type": "away",
-            "avg_price": 4.59,
-            "implied_pct": 20.6
-          },
-          {
-            "name": "Tottenham Hotspur",
-            "type": "home",
-            "avg_price": 1.75,
-            "implied_pct": 54.2
-          },
-          {
-            "name": "Empate",
-            "type": "draw",
-            "avg_price": 3.77,
-            "implied_pct": 25.1
-          }
-        ],
-        "totals": [
-          {
-            "name": "Mais de 2.5 gols",
-            "type": "over",
-            "point": 2.5,
-            "avg_price": 1.81,
-            "implied_pct": 26.2
-          },
-          {
-            "name": "Menos de 2.5 gols",
-            "type": "under",
-            "point": 2.5,
-            "avg_price": 1.99,
-            "implied_pct": 23.9
+            "implied_pct": 24.7
           },
           {
             "name": "Mais de 2.75 gols",
             "type": "over",
             "point": 2.75,
             "avg_price": 2.11,
-            "implied_pct": 22.5
+            "implied_pct": 22.6
           },
           {
             "name": "Menos de 2.75 gols",
             "type": "under",
             "point": 2.75,
             "avg_price": 1.74,
-            "implied_pct": 27.3
+            "implied_pct": 27.4
           }
         ],
         "btts": []
@@ -1420,26 +94,26 @@
       "commence_time": "2026-12-05T12:30:00Z",
       "home_team": "Chelsea",
       "away_team": "Liverpool",
-      "bookmaker_count": 22,
+      "bookmaker_count": 24,
       "markets": {
         "h2h": [
           {
             "name": "Chelsea",
             "type": "home",
-            "avg_price": 3.08,
-            "implied_pct": 30.6
+            "avg_price": 3.27,
+            "implied_pct": 28.9
           },
           {
             "name": "Liverpool",
             "type": "away",
-            "avg_price": 2.11,
-            "implied_pct": 44.5
+            "avg_price": 2.04,
+            "implied_pct": 46.3
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 3.78,
-            "implied_pct": 24.9
+            "avg_price": 3.81,
+            "implied_pct": 24.8
           }
         ],
         "totals": [
@@ -1448,28 +122,28 @@
             "type": "over",
             "point": 3.0,
             "avg_price": 1.77,
-            "implied_pct": 17.9
+            "implied_pct": 18.0
           },
           {
             "name": "Menos de 3.0 gols",
             "type": "under",
             "point": 3.0,
-            "avg_price": 2.08,
-            "implied_pct": 15.2
+            "avg_price": 2.12,
+            "implied_pct": 15.0
           },
           {
             "name": "Mais de 3.5 gols",
             "type": "over",
             "point": 3.5,
-            "avg_price": 2.17,
-            "implied_pct": 14.5
+            "avg_price": 2.21,
+            "implied_pct": 14.3
           },
           {
             "name": "Menos de 3.5 gols",
             "type": "under",
             "point": 3.5,
-            "avg_price": 1.66,
-            "implied_pct": 19.0
+            "avg_price": 1.64,
+            "implied_pct": 19.4
           },
           {
             "name": "Mais de 2.5 gols",
@@ -1482,8 +156,8 @@
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 2.63,
-            "implied_pct": 12.0
+            "avg_price": 2.66,
+            "implied_pct": 11.9
           }
         ],
         "btts": []
@@ -1496,26 +170,26 @@
       "commence_time": "2026-12-05T15:00:00Z",
       "home_team": "Aston Villa",
       "away_team": "Crystal Palace",
-      "bookmaker_count": 22,
+      "bookmaker_count": 24,
       "markets": {
         "h2h": [
           {
             "name": "Aston Villa",
             "type": "home",
-            "avg_price": 1.61,
-            "implied_pct": 58.4
+            "avg_price": 1.65,
+            "implied_pct": 57.3
           },
           {
             "name": "Crystal Palace",
             "type": "away",
-            "avg_price": 4.85,
-            "implied_pct": 19.4
+            "avg_price": 4.72,
+            "implied_pct": 20.0
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 4.24,
-            "implied_pct": 22.2
+            "avg_price": 4.18,
+            "implied_pct": 22.6
           }
         ],
         "totals": [
@@ -1523,43 +197,43 @@
             "name": "Mais de 3.0 gols",
             "type": "over",
             "point": 3.0,
-            "avg_price": 1.93,
-            "implied_pct": 16.4
+            "avg_price": 1.88,
+            "implied_pct": 16.9
           },
           {
             "name": "Menos de 3.0 gols",
             "type": "under",
             "point": 3.0,
-            "avg_price": 1.9,
-            "implied_pct": 16.7
-          },
-          {
-            "name": "Mais de 3.5 gols",
-            "type": "over",
-            "point": 3.5,
-            "avg_price": 2.33,
-            "implied_pct": 13.6
-          },
-          {
-            "name": "Menos de 3.5 gols",
-            "type": "under",
-            "point": 3.5,
-            "avg_price": 1.57,
-            "implied_pct": 20.2
+            "avg_price": 1.98,
+            "implied_pct": 16.0
           },
           {
             "name": "Mais de 2.5 gols",
             "type": "over",
             "point": 2.5,
             "avg_price": 1.57,
-            "implied_pct": 20.1
+            "implied_pct": 20.2
           },
           {
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 2.45,
+            "avg_price": 2.47,
             "implied_pct": 12.9
+          },
+          {
+            "name": "Mais de 3.5 gols",
+            "type": "over",
+            "point": 3.5,
+            "avg_price": 2.34,
+            "implied_pct": 13.6
+          },
+          {
+            "name": "Menos de 3.5 gols",
+            "type": "under",
+            "point": 3.5,
+            "avg_price": 1.56,
+            "implied_pct": 20.4
           }
         ],
         "btts": []
@@ -1572,26 +246,26 @@
       "commence_time": "2026-12-05T15:00:00Z",
       "home_team": "Bournemouth",
       "away_team": "Hull City",
-      "bookmaker_count": 22,
+      "bookmaker_count": 24,
       "markets": {
         "h2h": [
           {
             "name": "Bournemouth",
             "type": "home",
             "avg_price": 1.38,
-            "implied_pct": 68.4
+            "implied_pct": 68.5
           },
           {
             "name": "Hull City",
             "type": "away",
-            "avg_price": 7.43,
-            "implied_pct": 12.7
+            "avg_price": 7.53,
+            "implied_pct": 12.6
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 4.97,
-            "implied_pct": 19.0
+            "avg_price": 5.01,
+            "implied_pct": 18.9
           }
         ],
         "totals": [
@@ -1599,43 +273,29 @@
             "name": "Mais de 3.0 gols",
             "type": "over",
             "point": 3.0,
-            "avg_price": 1.94,
-            "implied_pct": 16.1
+            "avg_price": 1.99,
+            "implied_pct": 24.0
           },
           {
             "name": "Menos de 3.0 gols",
             "type": "under",
             "point": 3.0,
-            "avg_price": 1.88,
-            "implied_pct": 16.8
+            "avg_price": 1.86,
+            "implied_pct": 25.6
           },
           {
             "name": "Mais de 2.5 gols",
             "type": "over",
             "point": 2.5,
             "avg_price": 1.59,
-            "implied_pct": 19.8
+            "implied_pct": 30.0
           },
           {
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
             "avg_price": 2.34,
-            "implied_pct": 13.4
-          },
-          {
-            "name": "Mais de 3.5 gols",
-            "type": "over",
-            "point": 3.5,
-            "avg_price": 2.3,
-            "implied_pct": 13.7
-          },
-          {
-            "name": "Menos de 3.5 gols",
-            "type": "under",
-            "point": 3.5,
-            "avg_price": 1.55,
-            "implied_pct": 20.3
+            "implied_pct": 20.4
           }
         ],
         "btts": []
@@ -1648,26 +308,26 @@
       "commence_time": "2026-12-05T15:00:00Z",
       "home_team": "Manchester United",
       "away_team": "Coventry City",
-      "bookmaker_count": 22,
+      "bookmaker_count": 24,
       "markets": {
         "h2h": [
           {
             "name": "Coventry City",
             "type": "away",
-            "avg_price": 5.94,
-            "implied_pct": 15.8
+            "avg_price": 5.74,
+            "implied_pct": 16.5
           },
           {
             "name": "Manchester United",
             "type": "home",
-            "avg_price": 1.45,
-            "implied_pct": 64.8
+            "avg_price": 1.48,
+            "implied_pct": 63.8
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 4.87,
-            "implied_pct": 19.3
+            "avg_price": 4.81,
+            "implied_pct": 19.7
           }
         ],
         "totals": [
@@ -1675,56 +335,56 @@
             "name": "Mais de 3.25 gols",
             "type": "over",
             "point": 3.25,
-            "avg_price": 1.95,
-            "implied_pct": 12.1
+            "avg_price": 2.02,
+            "implied_pct": 11.8
           },
           {
             "name": "Menos de 3.25 gols",
             "type": "under",
             "point": 3.25,
             "avg_price": 1.88,
-            "implied_pct": 12.6
+            "implied_pct": 12.7
           },
           {
             "name": "Mais de 3.5 gols",
             "type": "over",
             "point": 3.5,
-            "avg_price": 2.14,
+            "avg_price": 2.16,
             "implied_pct": 11.1
           },
           {
             "name": "Menos de 3.5 gols",
             "type": "under",
             "point": 3.5,
-            "avg_price": 1.67,
-            "implied_pct": 14.1
+            "avg_price": 1.68,
+            "implied_pct": 14.3
           },
           {
             "name": "Mais de 2.5 gols",
             "type": "over",
             "point": 2.5,
-            "avg_price": 1.44,
-            "implied_pct": 16.4
+            "avg_price": 1.48,
+            "implied_pct": 16.2
           },
           {
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 2.73,
-            "implied_pct": 8.7
+            "avg_price": 2.68,
+            "implied_pct": 8.9
           },
           {
             "name": "Mais de 3.0 gols",
             "type": "over",
             "point": 3.0,
-            "avg_price": 1.72,
+            "avg_price": 1.74,
             "implied_pct": 13.8
           },
           {
             "name": "Menos de 3.0 gols",
             "type": "under",
             "point": 3.0,
-            "avg_price": 2.11,
+            "avg_price": 2.14,
             "implied_pct": 11.2
           }
         ],
@@ -1738,26 +398,26 @@
       "commence_time": "2026-12-05T15:00:00Z",
       "home_team": "Leeds United",
       "away_team": "Ipswich Town",
-      "bookmaker_count": 22,
+      "bookmaker_count": 24,
       "markets": {
         "h2h": [
           {
             "name": "Ipswich Town",
             "type": "away",
-            "avg_price": 6.16,
-            "implied_pct": 15.3
+            "avg_price": 6.63,
+            "implied_pct": 14.3
           },
           {
             "name": "Leeds United",
             "type": "home",
-            "avg_price": 1.48,
-            "implied_pct": 63.4
+            "avg_price": 1.45,
+            "implied_pct": 65.1
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 4.41,
-            "implied_pct": 21.4
+            "avg_price": 4.59,
+            "implied_pct": 20.6
           }
         ],
         "totals": [
@@ -1765,29 +425,43 @@
             "name": "Mais de 2.75 gols",
             "type": "over",
             "point": 2.75,
-            "avg_price": 1.88,
-            "implied_pct": 25.3
+            "avg_price": 1.9,
+            "implied_pct": 16.9
           },
           {
             "name": "Menos de 2.75 gols",
             "type": "under",
             "point": 2.75,
-            "avg_price": 1.95,
-            "implied_pct": 24.4
+            "avg_price": 1.98,
+            "implied_pct": 16.2
           },
           {
             "name": "Mais de 2.5 gols",
             "type": "over",
             "point": 2.5,
             "avg_price": 1.67,
-            "implied_pct": 28.5
+            "implied_pct": 19.2
           },
           {
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 2.19,
-            "implied_pct": 21.8
+            "avg_price": 2.21,
+            "implied_pct": 14.5
+          },
+          {
+            "name": "Mais de 3.0 gols",
+            "type": "over",
+            "point": 3.0,
+            "avg_price": 2.17,
+            "implied_pct": 14.8
+          },
+          {
+            "name": "Menos de 3.0 gols",
+            "type": "under",
+            "point": 3.0,
+            "avg_price": 1.74,
+            "implied_pct": 18.4
           }
         ],
         "btts": []
@@ -1800,26 +474,26 @@
       "commence_time": "2026-12-05T17:30:00Z",
       "home_team": "Nottingham Forest",
       "away_team": "Brighton and Hove Albion",
-      "bookmaker_count": 22,
+      "bookmaker_count": 24,
       "markets": {
         "h2h": [
           {
             "name": "Brighton and Hove Albion",
             "type": "away",
-            "avg_price": 2.43,
-            "implied_pct": 38.8
+            "avg_price": 2.44,
+            "implied_pct": 38.7
           },
           {
             "name": "Nottingham Forest",
             "type": "home",
-            "avg_price": 2.77,
-            "implied_pct": 33.9
+            "avg_price": 2.81,
+            "implied_pct": 33.6
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 3.45,
-            "implied_pct": 27.3
+            "avg_price": 3.42,
+            "implied_pct": 27.6
           }
         ],
         "totals": [
@@ -1827,15 +501,15 @@
             "name": "Mais de 2.5 gols",
             "type": "over",
             "point": 2.5,
-            "avg_price": 1.78,
-            "implied_pct": 53.2
+            "avg_price": 1.81,
+            "implied_pct": 52.5
           },
           {
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 2.02,
-            "implied_pct": 46.8
+            "avg_price": 2.0,
+            "implied_pct": 47.5
           }
         ],
         "btts": []
@@ -1848,26 +522,26 @@
       "commence_time": "2026-12-05T20:00:00Z",
       "home_team": "Brentford",
       "away_team": "Manchester City",
-      "bookmaker_count": 22,
+      "bookmaker_count": 24,
       "markets": {
         "h2h": [
           {
             "name": "Brentford",
             "type": "home",
-            "avg_price": 3.49,
-            "implied_pct": 27.0
+            "avg_price": 3.33,
+            "implied_pct": 28.4
           },
           {
             "name": "Manchester City",
             "type": "away",
-            "avg_price": 1.93,
-            "implied_pct": 48.7
+            "avg_price": 2.0,
+            "implied_pct": 47.4
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 3.86,
-            "implied_pct": 24.4
+            "avg_price": 3.91,
+            "implied_pct": 24.2
           }
         ],
         "totals": [
@@ -1882,36 +556,36 @@
             "name": "Menos de 3.0 gols",
             "type": "under",
             "point": 3.0,
-            "avg_price": 2.0,
+            "avg_price": 2.02,
             "implied_pct": 15.7
           },
           {
             "name": "Mais de 3.5 gols",
             "type": "over",
             "point": 3.5,
-            "avg_price": 2.25,
-            "implied_pct": 14.0
+            "avg_price": 2.28,
+            "implied_pct": 13.9
           },
           {
             "name": "Menos de 3.5 gols",
             "type": "under",
             "point": 3.5,
             "avg_price": 1.61,
-            "implied_pct": 19.6
+            "implied_pct": 19.7
           },
           {
             "name": "Mais de 2.5 gols",
             "type": "over",
             "point": 2.5,
-            "avg_price": 1.49,
-            "implied_pct": 21.2
+            "avg_price": 1.51,
+            "implied_pct": 21.0
           },
           {
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 2.58,
-            "implied_pct": 12.2
+            "avg_price": 2.56,
+            "implied_pct": 12.4
           }
         ],
         "btts": []
@@ -1924,26 +598,26 @@
       "commence_time": "2026-12-06T14:00:00Z",
       "home_team": "Everton",
       "away_team": "Fulham",
-      "bookmaker_count": 22,
+      "bookmaker_count": 23,
       "markets": {
         "h2h": [
           {
             "name": "Everton",
             "type": "home",
-            "avg_price": 2.32,
-            "implied_pct": 40.5
+            "avg_price": 2.33,
+            "implied_pct": 40.6
           },
           {
             "name": "Fulham",
             "type": "away",
-            "avg_price": 2.99,
-            "implied_pct": 31.4
+            "avg_price": 3.02,
+            "implied_pct": 31.3
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 3.35,
-            "implied_pct": 28.0
+            "avg_price": 3.36,
+            "implied_pct": 28.1
           }
         ],
         "totals": [
@@ -1951,15 +625,15 @@
             "name": "Mais de 2.5 gols",
             "type": "over",
             "point": 2.5,
-            "avg_price": 1.88,
-            "implied_pct": 50.4
+            "avg_price": 1.89,
+            "implied_pct": 50.2
           },
           {
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
             "avg_price": 1.91,
-            "implied_pct": 49.6
+            "implied_pct": 49.8
           }
         ],
         "btts": []
@@ -1972,26 +646,26 @@
       "commence_time": "2026-12-06T14:00:00Z",
       "home_team": "Newcastle United",
       "away_team": "Sunderland",
-      "bookmaker_count": 22,
+      "bookmaker_count": 23,
       "markets": {
         "h2h": [
           {
             "name": "Newcastle United",
             "type": "home",
-            "avg_price": 1.81,
-            "implied_pct": 51.9
+            "avg_price": 1.74,
+            "implied_pct": 54.3
           },
           {
             "name": "Sunderland",
             "type": "away",
-            "avg_price": 4.15,
-            "implied_pct": 22.6
+            "avg_price": 4.54,
+            "implied_pct": 20.8
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 3.69,
-            "implied_pct": 25.4
+            "avg_price": 3.78,
+            "implied_pct": 25.0
           }
         ],
         "totals": [
@@ -1999,15 +673,15 @@
             "name": "Mais de 2.5 gols",
             "type": "over",
             "point": 2.5,
-            "avg_price": 1.75,
-            "implied_pct": 54.0
+            "avg_price": 1.78,
+            "implied_pct": 53.3
           },
           {
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 2.05,
-            "implied_pct": 46.0
+            "avg_price": 2.03,
+            "implied_pct": 46.7
           }
         ],
         "btts": []
@@ -2020,26 +694,26 @@
       "commence_time": "2026-12-06T16:30:00Z",
       "home_team": "Tottenham Hotspur",
       "away_team": "Arsenal",
-      "bookmaker_count": 22,
+      "bookmaker_count": 23,
       "markets": {
         "h2h": [
           {
             "name": "Arsenal",
             "type": "away",
             "avg_price": 2.02,
-            "implied_pct": 46.7
+            "implied_pct": 46.8
           },
           {
             "name": "Tottenham Hotspur",
             "type": "home",
-            "avg_price": 3.58,
-            "implied_pct": 26.3
+            "avg_price": 3.62,
+            "implied_pct": 26.1
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 3.48,
-            "implied_pct": 27.0
+            "avg_price": 3.49,
+            "implied_pct": 27.1
           }
         ],
         "totals": [
@@ -2047,15 +721,677 @@
             "name": "Mais de 2.5 gols",
             "type": "over",
             "point": 2.5,
-            "avg_price": 1.85,
-            "implied_pct": 51.1
+            "avg_price": 1.87,
+            "implied_pct": 50.8
           },
           {
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
             "avg_price": 1.93,
-            "implied_pct": 48.9
+            "implied_pct": 49.2
+          }
+        ],
+        "btts": []
+      }
+    },
+    {
+      "id": "801891db3ea7475f18fd0a6454759397",
+      "league_key": "soccer_epl",
+      "league_name": "Premier League",
+      "commence_time": "2026-12-12T15:00:00Z",
+      "home_team": "Fulham",
+      "away_team": "Brentford",
+      "bookmaker_count": 17,
+      "markets": {
+        "h2h": [
+          {
+            "name": "Brentford",
+            "type": "away",
+            "avg_price": 2.55,
+            "implied_pct": 36.3
+          },
+          {
+            "name": "Fulham",
+            "type": "home",
+            "avg_price": 2.5,
+            "implied_pct": 36.9
+          },
+          {
+            "name": "Empate",
+            "type": "draw",
+            "avg_price": 3.46,
+            "implied_pct": 26.7
+          }
+        ],
+        "totals": [
+          {
+            "name": "Mais de 2.75 gols",
+            "type": "over",
+            "point": 2.75,
+            "avg_price": 1.88,
+            "implied_pct": 25.3
+          },
+          {
+            "name": "Menos de 2.75 gols",
+            "type": "under",
+            "point": 2.75,
+            "avg_price": 1.95,
+            "implied_pct": 24.4
+          },
+          {
+            "name": "Mais de 2.5 gols",
+            "type": "over",
+            "point": 2.5,
+            "avg_price": 1.68,
+            "implied_pct": 28.2
+          },
+          {
+            "name": "Menos de 2.5 gols",
+            "type": "under",
+            "point": 2.5,
+            "avg_price": 2.15,
+            "implied_pct": 22.1
+          }
+        ],
+        "btts": []
+      }
+    },
+    {
+      "id": "719efb642d4e7a8c77f8eb9bd37e0039",
+      "league_key": "soccer_epl",
+      "league_name": "Premier League",
+      "commence_time": "2026-12-12T15:00:00Z",
+      "home_team": "Ipswich Town",
+      "away_team": "Newcastle United",
+      "bookmaker_count": 17,
+      "markets": {
+        "h2h": [
+          {
+            "name": "Ipswich Town",
+            "type": "home",
+            "avg_price": 2.96,
+            "implied_pct": 31.5
+          },
+          {
+            "name": "Newcastle United",
+            "type": "away",
+            "avg_price": 2.18,
+            "implied_pct": 42.7
+          },
+          {
+            "name": "Empate",
+            "type": "draw",
+            "avg_price": 3.61,
+            "implied_pct": 25.8
+          }
+        ],
+        "totals": [
+          {
+            "name": "Mais de 3.0 gols",
+            "type": "over",
+            "point": 3.0,
+            "avg_price": 1.94,
+            "implied_pct": 24.5
+          },
+          {
+            "name": "Menos de 3.0 gols",
+            "type": "under",
+            "point": 3.0,
+            "avg_price": 1.89,
+            "implied_pct": 25.1
+          },
+          {
+            "name": "Mais de 2.5 gols",
+            "type": "over",
+            "point": 2.5,
+            "avg_price": 1.57,
+            "implied_pct": 30.2
+          },
+          {
+            "name": "Menos de 2.5 gols",
+            "type": "under",
+            "point": 2.5,
+            "avg_price": 2.35,
+            "implied_pct": 20.2
+          }
+        ],
+        "btts": []
+      }
+    },
+    {
+      "id": "6531f078db2bf0b53d3ea3c067f0ea9d",
+      "league_key": "soccer_epl",
+      "league_name": "Premier League",
+      "commence_time": "2026-12-12T15:00:00Z",
+      "home_team": "Liverpool",
+      "away_team": "Leeds United",
+      "bookmaker_count": 17,
+      "markets": {
+        "h2h": [
+          {
+            "name": "Leeds United",
+            "type": "away",
+            "avg_price": 4.66,
+            "implied_pct": 20.0
+          },
+          {
+            "name": "Liverpool",
+            "type": "home",
+            "avg_price": 1.65,
+            "implied_pct": 56.5
+          },
+          {
+            "name": "Empate",
+            "type": "draw",
+            "avg_price": 3.97,
+            "implied_pct": 23.5
+          }
+        ],
+        "totals": [
+          {
+            "name": "Mais de 2.75 gols",
+            "type": "over",
+            "point": 2.75,
+            "avg_price": 1.84,
+            "implied_pct": 25.8
+          },
+          {
+            "name": "Menos de 2.75 gols",
+            "type": "under",
+            "point": 2.75,
+            "avg_price": 2.0,
+            "implied_pct": 23.8
+          },
+          {
+            "name": "Mais de 2.5 gols",
+            "type": "over",
+            "point": 2.5,
+            "avg_price": 1.65,
+            "implied_pct": 28.8
+          },
+          {
+            "name": "Menos de 2.5 gols",
+            "type": "under",
+            "point": 2.5,
+            "avg_price": 2.19,
+            "implied_pct": 21.7
+          }
+        ],
+        "btts": []
+      }
+    },
+    {
+      "id": "6f104e29ae14ebba34d3b1059afbb51b",
+      "league_key": "soccer_epl",
+      "league_name": "Premier League",
+      "commence_time": "2026-12-12T17:30:00Z",
+      "home_team": "Manchester City",
+      "away_team": "Chelsea",
+      "bookmaker_count": 17,
+      "markets": {
+        "h2h": [
+          {
+            "name": "Chelsea",
+            "type": "away",
+            "avg_price": 5.57,
+            "implied_pct": 16.7
+          },
+          {
+            "name": "Manchester City",
+            "type": "home",
+            "avg_price": 1.47,
+            "implied_pct": 63.5
+          },
+          {
+            "name": "Empate",
+            "type": "draw",
+            "avg_price": 4.7,
+            "implied_pct": 19.8
+          }
+        ],
+        "totals": [
+          {
+            "name": "Mais de 3.25 gols",
+            "type": "over",
+            "point": 3.25,
+            "avg_price": 1.83,
+            "implied_pct": 17.3
+          },
+          {
+            "name": "Menos de 3.25 gols",
+            "type": "under",
+            "point": 3.25,
+            "avg_price": 2.01,
+            "implied_pct": 15.7
+          },
+          {
+            "name": "Mais de 2.5 gols",
+            "type": "over",
+            "point": 2.5,
+            "avg_price": 1.4,
+            "implied_pct": 22.5
+          },
+          {
+            "name": "Menos de 2.5 gols",
+            "type": "under",
+            "point": 2.5,
+            "avg_price": 2.94,
+            "implied_pct": 10.8
+          },
+          {
+            "name": "Mais de 3.5 gols",
+            "type": "over",
+            "point": 3.5,
+            "avg_price": 2.01,
+            "implied_pct": 15.8
+          },
+          {
+            "name": "Menos de 3.5 gols",
+            "type": "under",
+            "point": 3.5,
+            "avg_price": 1.76,
+            "implied_pct": 17.9
+          }
+        ],
+        "btts": []
+      }
+    },
+    {
+      "id": "2c8e89da011b4cea07b855999e1af51d",
+      "league_key": "soccer_epl",
+      "league_name": "Premier League",
+      "commence_time": "2026-12-13T14:00:00Z",
+      "home_team": "Arsenal",
+      "away_team": "Bournemouth",
+      "bookmaker_count": 17,
+      "markets": {
+        "h2h": [
+          {
+            "name": "Arsenal",
+            "type": "home",
+            "avg_price": 1.55,
+            "implied_pct": 59.3
+          },
+          {
+            "name": "Bournemouth",
+            "type": "away",
+            "avg_price": 5.07,
+            "implied_pct": 18.1
+          },
+          {
+            "name": "Empate",
+            "type": "draw",
+            "avg_price": 4.08,
+            "implied_pct": 22.5
+          }
+        ],
+        "totals": [
+          {
+            "name": "Mais de 2.75 gols",
+            "type": "over",
+            "point": 2.75,
+            "avg_price": 1.96,
+            "implied_pct": 24.2
+          },
+          {
+            "name": "Menos de 2.75 gols",
+            "type": "under",
+            "point": 2.75,
+            "avg_price": 1.88,
+            "implied_pct": 25.3
+          },
+          {
+            "name": "Mais de 2.5 gols",
+            "type": "over",
+            "point": 2.5,
+            "avg_price": 1.72,
+            "implied_pct": 27.6
+          },
+          {
+            "name": "Menos de 2.5 gols",
+            "type": "under",
+            "point": 2.5,
+            "avg_price": 2.07,
+            "implied_pct": 22.9
+          }
+        ],
+        "btts": []
+      }
+    },
+    {
+      "id": "4ca33aecfb8b326b3972b8d72f3ee179",
+      "league_key": "soccer_epl",
+      "league_name": "Premier League",
+      "commence_time": "2026-12-13T14:00:00Z",
+      "home_team": "Brighton and Hove Albion",
+      "away_team": "Everton",
+      "bookmaker_count": 17,
+      "markets": {
+        "h2h": [
+          {
+            "name": "Brighton and Hove Albion",
+            "type": "home",
+            "avg_price": 1.59,
+            "implied_pct": 57.8
+          },
+          {
+            "name": "Everton",
+            "type": "away",
+            "avg_price": 4.78,
+            "implied_pct": 19.2
+          },
+          {
+            "name": "Empate",
+            "type": "draw",
+            "avg_price": 3.99,
+            "implied_pct": 23.0
+          }
+        ],
+        "totals": [
+          {
+            "name": "Mais de 2.75 gols",
+            "type": "over",
+            "point": 2.75,
+            "avg_price": 1.9,
+            "implied_pct": 25.0
+          },
+          {
+            "name": "Menos de 2.75 gols",
+            "type": "under",
+            "point": 2.75,
+            "avg_price": 1.93,
+            "implied_pct": 24.6
+          },
+          {
+            "name": "Mais de 2.5 gols",
+            "type": "over",
+            "point": 2.5,
+            "avg_price": 1.7,
+            "implied_pct": 27.9
+          },
+          {
+            "name": "Menos de 2.5 gols",
+            "type": "under",
+            "point": 2.5,
+            "avg_price": 2.11,
+            "implied_pct": 22.5
+          }
+        ],
+        "btts": []
+      }
+    },
+    {
+      "id": "34d1c7380c6c304f12e434c3c87e430f",
+      "league_key": "soccer_epl",
+      "league_name": "Premier League",
+      "commence_time": "2026-12-13T14:00:00Z",
+      "home_team": "Sunderland",
+      "away_team": "Nottingham Forest",
+      "bookmaker_count": 17,
+      "markets": {
+        "h2h": [
+          {
+            "name": "Nottingham Forest",
+            "type": "away",
+            "avg_price": 2.27,
+            "implied_pct": 40.8
+          },
+          {
+            "name": "Sunderland",
+            "type": "home",
+            "avg_price": 3.06,
+            "implied_pct": 30.4
+          },
+          {
+            "name": "Empate",
+            "type": "draw",
+            "avg_price": 3.23,
+            "implied_pct": 28.8
+          }
+        ],
+        "totals": [
+          {
+            "name": "Mais de 2.25 gols",
+            "type": "over",
+            "point": 2.25,
+            "avg_price": 1.83,
+            "implied_pct": 26.0
+          },
+          {
+            "name": "Menos de 2.25 gols",
+            "type": "under",
+            "point": 2.25,
+            "avg_price": 2.01,
+            "implied_pct": 23.6
+          },
+          {
+            "name": "Mais de 2.5 gols",
+            "type": "over",
+            "point": 2.5,
+            "avg_price": 2.06,
+            "implied_pct": 23.1
+          },
+          {
+            "name": "Menos de 2.5 gols",
+            "type": "under",
+            "point": 2.5,
+            "avg_price": 1.74,
+            "implied_pct": 27.4
+          }
+        ],
+        "btts": []
+      }
+    },
+    {
+      "id": "df7807df6be2c01cc46b590122c1cd7c",
+      "league_key": "soccer_epl",
+      "league_name": "Premier League",
+      "commence_time": "2026-12-13T16:30:00Z",
+      "home_team": "Coventry City",
+      "away_team": "Aston Villa",
+      "bookmaker_count": 17,
+      "markets": {
+        "h2h": [
+          {
+            "name": "Aston Villa",
+            "type": "away",
+            "avg_price": 1.87,
+            "implied_pct": 49.8
+          },
+          {
+            "name": "Coventry City",
+            "type": "home",
+            "avg_price": 3.67,
+            "implied_pct": 25.4
+          },
+          {
+            "name": "Empate",
+            "type": "draw",
+            "avg_price": 3.76,
+            "implied_pct": 24.8
+          }
+        ],
+        "totals": [
+          {
+            "name": "Mais de 2.75 gols",
+            "type": "over",
+            "point": 2.75,
+            "avg_price": 1.77,
+            "implied_pct": 17.9
+          },
+          {
+            "name": "Menos de 2.75 gols",
+            "type": "under",
+            "point": 2.75,
+            "avg_price": 2.09,
+            "implied_pct": 15.2
+          },
+          {
+            "name": "Mais de 2.5 gols",
+            "type": "over",
+            "point": 2.5,
+            "avg_price": 1.59,
+            "implied_pct": 19.9
+          },
+          {
+            "name": "Menos de 2.5 gols",
+            "type": "under",
+            "point": 2.5,
+            "avg_price": 2.3,
+            "implied_pct": 13.8
+          },
+          {
+            "name": "Mais de 3.5 gols",
+            "type": "over",
+            "point": 3.5,
+            "avg_price": 2.46,
+            "implied_pct": 12.9
+          },
+          {
+            "name": "Menos de 3.5 gols",
+            "type": "under",
+            "point": 3.5,
+            "avg_price": 1.56,
+            "implied_pct": 20.3
+          }
+        ],
+        "btts": []
+      }
+    },
+    {
+      "id": "547d4be26857a5298eebdcb3e90b2ffa",
+      "league_key": "soccer_epl",
+      "league_name": "Premier League",
+      "commence_time": "2026-12-13T19:00:00Z",
+      "home_team": "Crystal Palace",
+      "away_team": "Manchester United",
+      "bookmaker_count": 17,
+      "markets": {
+        "h2h": [
+          {
+            "name": "Crystal Palace",
+            "type": "home",
+            "avg_price": 3.32,
+            "implied_pct": 28.0
+          },
+          {
+            "name": "Manchester United",
+            "type": "away",
+            "avg_price": 1.97,
+            "implied_pct": 47.2
+          },
+          {
+            "name": "Empate",
+            "type": "draw",
+            "avg_price": 3.76,
+            "implied_pct": 24.8
+          }
+        ],
+        "totals": [
+          {
+            "name": "Mais de 3.0 gols",
+            "type": "over",
+            "point": 3.0,
+            "avg_price": 1.95,
+            "implied_pct": 16.3
+          },
+          {
+            "name": "Menos de 3.0 gols",
+            "type": "under",
+            "point": 3.0,
+            "avg_price": 1.88,
+            "implied_pct": 16.9
+          },
+          {
+            "name": "Mais de 2.5 gols",
+            "type": "over",
+            "point": 2.5,
+            "avg_price": 1.56,
+            "implied_pct": 20.3
+          },
+          {
+            "name": "Menos de 2.5 gols",
+            "type": "under",
+            "point": 2.5,
+            "avg_price": 2.32,
+            "implied_pct": 13.7
+          },
+          {
+            "name": "Mais de 3.5 gols",
+            "type": "over",
+            "point": 3.5,
+            "avg_price": 2.42,
+            "implied_pct": 13.2
+          },
+          {
+            "name": "Menos de 3.5 gols",
+            "type": "under",
+            "point": 3.5,
+            "avg_price": 1.62,
+            "implied_pct": 19.6
+          }
+        ],
+        "btts": []
+      }
+    },
+    {
+      "id": "3687b7421ae896a7d4f204ac3a424207",
+      "league_key": "soccer_epl",
+      "league_name": "Premier League",
+      "commence_time": "2026-12-14T20:00:00Z",
+      "home_team": "Hull City",
+      "away_team": "Tottenham Hotspur",
+      "bookmaker_count": 15,
+      "markets": {
+        "h2h": [
+          {
+            "name": "Hull City",
+            "type": "home",
+            "avg_price": 4.66,
+            "implied_pct": 19.7
+          },
+          {
+            "name": "Tottenham Hotspur",
+            "type": "away",
+            "avg_price": 1.6,
+            "implied_pct": 57.6
+          },
+          {
+            "name": "Empate",
+            "type": "draw",
+            "avg_price": 4.05,
+            "implied_pct": 22.7
+          }
+        ],
+        "totals": [
+          {
+            "name": "Mais de 2.75 gols",
+            "type": "over",
+            "point": 2.75,
+            "avg_price": 1.85,
+            "implied_pct": 25.7
+          },
+          {
+            "name": "Menos de 2.75 gols",
+            "type": "under",
+            "point": 2.75,
+            "avg_price": 1.99,
+            "implied_pct": 23.9
+          },
+          {
+            "name": "Mais de 2.5 gols",
+            "type": "over",
+            "point": 2.5,
+            "avg_price": 1.65,
+            "implied_pct": 28.8
+          },
+          {
+            "name": "Menos de 2.5 gols",
+            "type": "under",
+            "point": 2.5,
+            "avg_price": 2.19,
+            "implied_pct": 21.7
           }
         ],
         "btts": []
@@ -2068,26 +1404,26 @@
       "commence_time": "2026-12-08T17:45:00Z",
       "home_team": "Viking FK",
       "away_team": "Feyenoord",
-      "bookmaker_count": 21,
+      "bookmaker_count": 20,
       "markets": {
         "h2h": [
           {
             "name": "Feyenoord",
             "type": "away",
-            "avg_price": 2.33,
-            "implied_pct": 40.3
+            "avg_price": 2.39,
+            "implied_pct": 39.5
           },
           {
             "name": "Viking FK",
             "type": "home",
-            "avg_price": 2.66,
-            "implied_pct": 35.3
+            "avg_price": 2.6,
+            "implied_pct": 36.2
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 3.85,
-            "implied_pct": 24.4
+            "avg_price": 3.87,
+            "implied_pct": 24.3
           }
         ],
         "totals": [
@@ -2095,29 +1431,29 @@
             "name": "Mais de 3.5 gols",
             "type": "over",
             "point": 3.5,
-            "avg_price": 1.9,
-            "implied_pct": 24.9
+            "avg_price": 1.89,
+            "implied_pct": 25.0
           },
           {
             "name": "Menos de 3.5 gols",
             "type": "under",
             "point": 3.5,
-            "avg_price": 1.87,
-            "implied_pct": 25.3
+            "avg_price": 1.88,
+            "implied_pct": 25.2
           },
           {
             "name": "Mais de 2.5 gols",
             "type": "over",
             "point": 2.5,
-            "avg_price": 1.36,
-            "implied_pct": 34.7
+            "avg_price": 1.38,
+            "implied_pct": 34.3
           },
           {
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 3.13,
-            "implied_pct": 15.1
+            "avg_price": 3.06,
+            "implied_pct": 15.5
           }
         ],
         "btts": []
@@ -2130,26 +1466,26 @@
       "commence_time": "2026-12-08T17:45:00Z",
       "home_team": "Villarreal",
       "away_team": "Sabah FK",
-      "bookmaker_count": 21,
+      "bookmaker_count": 20,
       "markets": {
         "h2h": [
           {
             "name": "Sabah FK",
             "type": "away",
-            "avg_price": 12.15,
-            "implied_pct": 7.7
+            "avg_price": 12.46,
+            "implied_pct": 7.6
           },
           {
             "name": "Villarreal",
             "type": "home",
             "avg_price": 1.17,
-            "implied_pct": 80.2
+            "implied_pct": 80.5
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 7.84,
-            "implied_pct": 12.0
+            "avg_price": 7.92,
+            "implied_pct": 11.9
           }
         ],
         "totals": [
@@ -2164,7 +1500,7 @@
             "name": "Menos de 3.5 gols",
             "type": "under",
             "point": 3.5,
-            "avg_price": 2.24,
+            "avg_price": 2.23,
             "implied_pct": 10.6
           },
           {
@@ -2178,15 +1514,15 @@
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 4.15,
-            "implied_pct": 5.7
+            "avg_price": 4.22,
+            "implied_pct": 5.6
           },
           {
             "name": "Mais de 3.75 gols",
             "type": "over",
             "point": 3.75,
             "avg_price": 1.75,
-            "implied_pct": 13.5
+            "implied_pct": 13.6
           },
           {
             "name": "Menos de 3.75 gols",
@@ -2220,13 +1556,13 @@
       "commence_time": "2026-12-08T20:00:00Z",
       "home_team": "AEK Athens",
       "away_team": "Galatasaray",
-      "bookmaker_count": 21,
+      "bookmaker_count": 20,
       "markets": {
         "h2h": [
           {
             "name": "AEK Athens",
             "type": "home",
-            "avg_price": 2.48,
+            "avg_price": 2.49,
             "implied_pct": 37.8
           },
           {
@@ -2238,7 +1574,7 @@
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 3.65,
+            "avg_price": 3.66,
             "implied_pct": 25.7
           }
         ],
@@ -2247,7 +1583,7 @@
             "name": "Mais de 3.5 gols",
             "type": "over",
             "point": 3.5,
-            "avg_price": 2.24,
+            "avg_price": 2.25,
             "implied_pct": 10.6
           },
           {
@@ -2255,14 +1591,14 @@
             "type": "under",
             "point": 3.5,
             "avg_price": 1.62,
-            "implied_pct": 14.6
+            "implied_pct": 14.7
           },
           {
             "name": "Mais de 2.5 gols",
             "type": "over",
             "point": 2.5,
-            "avg_price": 1.52,
-            "implied_pct": 15.6
+            "avg_price": 1.54,
+            "implied_pct": 15.4
           },
           {
             "name": "Menos de 2.5 gols",
@@ -2310,26 +1646,26 @@
       "commence_time": "2026-12-08T20:00:00Z",
       "home_team": "AS Roma",
       "away_team": "Sporting Lisbon",
-      "bookmaker_count": 21,
+      "bookmaker_count": 20,
       "markets": {
         "h2h": [
           {
             "name": "AS Roma",
             "type": "home",
             "avg_price": 1.59,
-            "implied_pct": 59.2
+            "implied_pct": 59.3
           },
           {
             "name": "Sporting Lisbon",
             "type": "away",
-            "avg_price": 4.89,
+            "avg_price": 4.91,
             "implied_pct": 19.2
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 4.36,
-            "implied_pct": 21.6
+            "avg_price": 4.38,
+            "implied_pct": 21.5
           }
         ],
         "totals": [
@@ -2344,21 +1680,21 @@
             "name": "Menos de 3.5 gols",
             "type": "under",
             "point": 3.5,
-            "avg_price": 1.72,
-            "implied_pct": 18.4
+            "avg_price": 1.71,
+            "implied_pct": 18.5
           },
           {
             "name": "Mais de 2.5 gols",
             "type": "over",
             "point": 2.5,
-            "avg_price": 1.43,
-            "implied_pct": 22.1
+            "avg_price": 1.44,
+            "implied_pct": 21.9
           },
           {
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 2.78,
+            "avg_price": 2.79,
             "implied_pct": 11.4
           },
           {
@@ -2373,7 +1709,7 @@
             "type": "under",
             "point": 3.25,
             "avg_price": 1.9,
-            "implied_pct": 16.6
+            "implied_pct": 16.7
           }
         ],
         "btts": []
@@ -2386,26 +1722,26 @@
       "commence_time": "2026-12-08T20:00:00Z",
       "home_team": "Aston Villa",
       "away_team": "Paris Saint Germain",
-      "bookmaker_count": 21,
+      "bookmaker_count": 20,
       "markets": {
         "h2h": [
           {
             "name": "Aston Villa",
             "type": "home",
-            "avg_price": 3.65,
+            "avg_price": 3.67,
             "implied_pct": 25.7
           },
           {
             "name": "Paris Saint Germain",
             "type": "away",
-            "avg_price": 1.84,
-            "implied_pct": 51.0
+            "avg_price": 1.85,
+            "implied_pct": 51.1
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 4.03,
-            "implied_pct": 23.3
+            "avg_price": 4.05,
+            "implied_pct": 23.2
           }
         ],
         "totals": [
@@ -2413,14 +1749,14 @@
             "name": "Mais de 2.5 gols",
             "type": "over",
             "point": 2.5,
-            "avg_price": 1.43,
-            "implied_pct": 22.1
+            "avg_price": 1.44,
+            "implied_pct": 21.9
           },
           {
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 2.78,
+            "avg_price": 2.79,
             "implied_pct": 11.4
           },
           {
@@ -2428,14 +1764,14 @@
             "type": "over",
             "point": 3.5,
             "avg_price": 2.05,
-            "implied_pct": 15.4
+            "implied_pct": 15.5
           },
           {
             "name": "Menos de 3.5 gols",
             "type": "under",
             "point": 3.5,
-            "avg_price": 1.75,
-            "implied_pct": 18.1
+            "avg_price": 1.74,
+            "implied_pct": 18.2
           },
           {
             "name": "Mais de 3.25 gols",
@@ -2462,26 +1798,26 @@
       "commence_time": "2026-12-08T20:00:00Z",
       "home_team": "Barcelona",
       "away_team": "Manchester City",
-      "bookmaker_count": 21,
+      "bookmaker_count": 20,
       "markets": {
         "h2h": [
           {
             "name": "Barcelona",
             "type": "home",
-            "avg_price": 1.72,
-            "implied_pct": 54.8
+            "avg_price": 1.74,
+            "implied_pct": 54.1
           },
           {
             "name": "Manchester City",
             "type": "away",
-            "avg_price": 3.8,
-            "implied_pct": 24.8
+            "avg_price": 3.72,
+            "implied_pct": 25.3
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 4.61,
-            "implied_pct": 20.4
+            "avg_price": 4.58,
+            "implied_pct": 20.6
           }
         ],
         "totals": [
@@ -2489,14 +1825,14 @@
             "name": "Mais de 4.5 gols",
             "type": "over",
             "point": 4.5,
-            "avg_price": 2.27,
-            "implied_pct": 10.4
+            "avg_price": 2.26,
+            "implied_pct": 10.5
           },
           {
             "name": "Menos de 4.5 gols",
             "type": "under",
             "point": 4.5,
-            "avg_price": 1.62,
+            "avg_price": 1.63,
             "implied_pct": 14.6
           },
           {
@@ -2510,21 +1846,21 @@
             "name": "Menos de 3.5 gols",
             "type": "under",
             "point": 3.5,
-            "avg_price": 2.26,
-            "implied_pct": 10.4
+            "avg_price": 2.29,
+            "implied_pct": 10.3
           },
           {
             "name": "Mais de 2.5 gols",
             "type": "over",
             "point": 2.5,
-            "avg_price": 1.22,
-            "implied_pct": 19.3
+            "avg_price": 1.23,
+            "implied_pct": 19.2
           },
           {
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 4.21,
+            "avg_price": 4.22,
             "implied_pct": 5.6
           },
           {
@@ -2539,7 +1875,7 @@
             "type": "under",
             "point": 4.0,
             "avg_price": 1.94,
-            "implied_pct": 12.1
+            "implied_pct": 12.2
           }
         ],
         "btts": []
@@ -2552,26 +1888,26 @@
       "commence_time": "2026-12-08T20:00:00Z",
       "home_team": "Bayern Munich",
       "away_team": "Slavia Praha",
-      "bookmaker_count": 21,
+      "bookmaker_count": 20,
       "markets": {
         "h2h": [
           {
             "name": "Bayern Munich",
             "type": "home",
-            "avg_price": 1.18,
-            "implied_pct": 80.4
+            "avg_price": 1.15,
+            "implied_pct": 81.9
           },
           {
             "name": "Slavia Praha",
             "type": "away",
-            "avg_price": 12.94,
-            "implied_pct": 7.3
+            "avg_price": 14.47,
+            "implied_pct": 6.5
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 7.69,
-            "implied_pct": 12.3
+            "avg_price": 8.18,
+            "implied_pct": 11.6
           }
         ],
         "totals": [
@@ -2579,71 +1915,71 @@
             "name": "Mais de 3.5 gols",
             "type": "over",
             "point": 3.5,
-            "avg_price": 1.67,
-            "implied_pct": 11.3
+            "avg_price": 1.65,
+            "implied_pct": 11.5
           },
           {
             "name": "Menos de 3.5 gols",
             "type": "under",
             "point": 3.5,
-            "avg_price": 2.15,
-            "implied_pct": 8.8
+            "avg_price": 2.19,
+            "implied_pct": 8.7
           },
           {
             "name": "Mais de 2.5 gols",
             "type": "over",
             "point": 2.5,
-            "avg_price": 1.26,
-            "implied_pct": 15.1
+            "avg_price": 1.24,
+            "implied_pct": 15.3
           },
           {
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 3.85,
-            "implied_pct": 4.9
+            "avg_price": 4.11,
+            "implied_pct": 4.6
           },
           {
             "name": "Mais de 4.5 gols",
             "type": "over",
             "point": 4.5,
-            "avg_price": 2.51,
-            "implied_pct": 7.5
+            "avg_price": 2.46,
+            "implied_pct": 7.7
           },
           {
             "name": "Menos de 4.5 gols",
             "type": "under",
             "point": 4.5,
-            "avg_price": 1.54,
-            "implied_pct": 12.3
+            "avg_price": 1.56,
+            "implied_pct": 12.2
           },
           {
             "name": "Mais de 3.75 gols",
             "type": "over",
             "point": 3.75,
-            "avg_price": 1.81,
-            "implied_pct": 10.5
+            "avg_price": 1.78,
+            "implied_pct": 10.7
           },
           {
             "name": "Menos de 3.75 gols",
             "type": "under",
             "point": 3.75,
-            "avg_price": 2.01,
-            "implied_pct": 9.4
+            "avg_price": 2.06,
+            "implied_pct": 9.2
           },
           {
             "name": "Mais de 4.0 gols",
             "type": "over",
             "point": 4.0,
-            "avg_price": 1.98,
-            "implied_pct": 9.6
+            "avg_price": 2.03,
+            "implied_pct": 9.3
           },
           {
             "name": "Menos de 4.0 gols",
             "type": "under",
             "point": 4.0,
-            "avg_price": 1.8,
-            "implied_pct": 10.5
+            "avg_price": 1.76,
+            "implied_pct": 10.8
           }
         ],
         "btts": []
@@ -2656,14 +1992,14 @@
       "commence_time": "2026-12-08T20:00:00Z",
       "home_team": "Napoli",
       "away_team": "Club Brugge",
-      "bookmaker_count": 21,
+      "bookmaker_count": 20,
       "markets": {
         "h2h": [
           {
             "name": "Club Brugge",
             "type": "away",
             "avg_price": 3.95,
-            "implied_pct": 23.8
+            "implied_pct": 23.9
           },
           {
             "name": "Napoli",
@@ -2674,7 +2010,7 @@
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 4.15,
+            "avg_price": 4.16,
             "implied_pct": 22.7
           }
         ],
@@ -2684,7 +2020,7 @@
             "type": "over",
             "point": 3.5,
             "avg_price": 2.01,
-            "implied_pct": 15.7
+            "implied_pct": 15.8
           },
           {
             "name": "Menos de 3.5 gols",
@@ -2697,15 +2033,15 @@
             "name": "Mais de 2.5 gols",
             "type": "over",
             "point": 2.5,
-            "avg_price": 1.41,
-            "implied_pct": 22.4
+            "avg_price": 1.44,
+            "implied_pct": 22.1
           },
           {
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 2.85,
-            "implied_pct": 11.1
+            "avg_price": 2.83,
+            "implied_pct": 11.2
           },
           {
             "name": "Mais de 3.25 gols",
@@ -2719,7 +2055,7 @@
             "type": "under",
             "point": 3.25,
             "avg_price": 2.0,
-            "implied_pct": 15.8
+            "implied_pct": 15.9
           }
         ],
         "btts": []
@@ -2732,26 +2068,26 @@
       "commence_time": "2026-12-08T20:00:00Z",
       "home_team": "Manchester United",
       "away_team": "RB Leipzig",
-      "bookmaker_count": 21,
+      "bookmaker_count": 20,
       "markets": {
         "h2h": [
           {
             "name": "Manchester United",
             "type": "home",
-            "avg_price": 1.9,
-            "implied_pct": 49.4
+            "avg_price": 1.93,
+            "implied_pct": 48.8
           },
           {
             "name": "RB Leipzig",
             "type": "away",
-            "avg_price": 3.37,
-            "implied_pct": 27.9
+            "avg_price": 3.31,
+            "implied_pct": 28.4
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 4.15,
-            "implied_pct": 22.7
+            "avg_price": 4.12,
+            "implied_pct": 22.8
           }
         ],
         "totals": [
@@ -2759,15 +2095,15 @@
             "name": "Mais de 3.5 gols",
             "type": "over",
             "point": 3.5,
-            "avg_price": 1.8,
-            "implied_pct": 26.3
+            "avg_price": 1.82,
+            "implied_pct": 26.0
           },
           {
             "name": "Menos de 3.5 gols",
             "type": "under",
             "point": 3.5,
-            "avg_price": 1.99,
-            "implied_pct": 23.8
+            "avg_price": 1.96,
+            "implied_pct": 24.3
           },
           {
             "name": "Mais de 2.5 gols",
@@ -2780,8 +2116,8 @@
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 3.29,
-            "implied_pct": 14.4
+            "avg_price": 3.31,
+            "implied_pct": 14.3
           }
         ],
         "btts": []
@@ -2800,20 +2136,20 @@
           {
             "name": "Como",
             "type": "away",
-            "avg_price": 2.38,
+            "avg_price": 2.39,
             "implied_pct": 39.3
           },
           {
             "name": "Real Betis",
             "type": "home",
-            "avg_price": 2.63,
+            "avg_price": 2.64,
             "implied_pct": 35.6
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 3.71,
-            "implied_pct": 25.2
+            "avg_price": 3.76,
+            "implied_pct": 25.0
           }
         ],
         "totals": [
@@ -2822,14 +2158,14 @@
             "type": "over",
             "point": 3.5,
             "avg_price": 2.29,
-            "implied_pct": 13.7
+            "implied_pct": 13.8
           },
           {
             "name": "Menos de 3.5 gols",
             "type": "under",
             "point": 3.5,
             "avg_price": 1.6,
-            "implied_pct": 19.7
+            "implied_pct": 19.8
           },
           {
             "name": "Mais de 2.5 gols",
@@ -2842,15 +2178,15 @@
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 2.46,
-            "implied_pct": 12.8
+            "avg_price": 2.5,
+            "implied_pct": 12.6
           },
           {
             "name": "Mais de 3.0 gols",
             "type": "over",
             "point": 3.0,
             "avg_price": 1.84,
-            "implied_pct": 17.1
+            "implied_pct": 17.2
           },
           {
             "name": "Menos de 3.0 gols",
@@ -2876,19 +2212,19 @@
           {
             "name": "Shakhtar Donetsk",
             "type": "away",
-            "avg_price": 1.65,
-            "implied_pct": 56.8
+            "avg_price": 1.66,
+            "implied_pct": 57.0
           },
           {
             "name": "ŠK Slovan Bratislava",
             "type": "home",
-            "avg_price": 4.62,
-            "implied_pct": 20.3
+            "avg_price": 4.69,
+            "implied_pct": 20.1
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 4.09,
+            "avg_price": 4.13,
             "implied_pct": 22.9
           }
         ],
@@ -2897,14 +2233,14 @@
             "name": "Mais de 2.5 gols",
             "type": "over",
             "point": 2.5,
-            "avg_price": 1.59,
-            "implied_pct": 19.8
+            "avg_price": 1.6,
+            "implied_pct": 19.7
           },
           {
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 2.33,
+            "avg_price": 2.34,
             "implied_pct": 13.5
           },
           {
@@ -2926,14 +2262,14 @@
             "type": "over",
             "point": 3.0,
             "avg_price": 1.96,
-            "implied_pct": 16.0
+            "implied_pct": 16.1
           },
           {
             "name": "Menos de 3.0 gols",
             "type": "under",
             "point": 3.0,
             "avg_price": 1.85,
-            "implied_pct": 17.0
+            "implied_pct": 17.1
           }
         ],
         "btts": []
@@ -2952,20 +2288,20 @@
           {
             "name": "Arsenal",
             "type": "home",
-            "avg_price": 2.17,
-            "implied_pct": 43.2
+            "avg_price": 2.19,
+            "implied_pct": 43.1
           },
           {
             "name": "Real Madrid",
             "type": "away",
             "avg_price": 2.91,
-            "implied_pct": 32.2
+            "implied_pct": 32.4
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 3.8,
-            "implied_pct": 24.7
+            "avg_price": 3.86,
+            "implied_pct": 24.5
           }
         ],
         "totals": [
@@ -2973,29 +2309,29 @@
             "name": "Mais de 3.5 gols",
             "type": "over",
             "point": 3.5,
-            "avg_price": 2.27,
+            "avg_price": 2.28,
             "implied_pct": 13.9
           },
           {
             "name": "Menos de 3.5 gols",
             "type": "under",
             "point": 3.5,
-            "avg_price": 1.61,
-            "implied_pct": 19.6
+            "avg_price": 1.6,
+            "implied_pct": 19.7
           },
           {
             "name": "Mais de 2.5 gols",
             "type": "over",
             "point": 2.5,
-            "avg_price": 1.54,
-            "implied_pct": 20.5
+            "avg_price": 1.56,
+            "implied_pct": 20.3
           },
           {
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 2.47,
-            "implied_pct": 12.8
+            "avg_price": 2.46,
+            "implied_pct": 12.9
           },
           {
             "name": "Mais de 3.0 gols",
@@ -3028,19 +2364,19 @@
           {
             "name": "Atlético Madrid",
             "type": "away",
-            "avg_price": 1.92,
+            "avg_price": 1.93,
             "implied_pct": 48.7
           },
           {
             "name": "PSV Eindhoven",
             "type": "home",
-            "avg_price": 3.35,
+            "avg_price": 3.38,
             "implied_pct": 27.9
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 3.99,
+            "avg_price": 4.03,
             "implied_pct": 23.4
           }
         ],
@@ -3049,29 +2385,29 @@
             "name": "Mais de 3.5 gols",
             "type": "over",
             "point": 3.5,
-            "avg_price": 2.01,
-            "implied_pct": 23.5
+            "avg_price": 2.0,
+            "implied_pct": 23.7
           },
           {
             "name": "Menos de 3.5 gols",
             "type": "under",
             "point": 3.5,
-            "avg_price": 1.78,
+            "avg_price": 1.79,
             "implied_pct": 26.5
           },
           {
             "name": "Mais de 2.5 gols",
             "type": "over",
             "point": 2.5,
-            "avg_price": 1.4,
-            "implied_pct": 33.8
+            "avg_price": 1.42,
+            "implied_pct": 33.5
           },
           {
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 2.94,
-            "implied_pct": 16.1
+            "avg_price": 2.91,
+            "implied_pct": 16.3
           }
         ],
         "btts": []
@@ -3090,20 +2426,20 @@
           {
             "name": "Bodø/Glimt",
             "type": "away",
-            "avg_price": 2.87,
-            "implied_pct": 32.5
+            "avg_price": 2.89,
+            "implied_pct": 32.6
           },
           {
             "name": "RC Lens",
             "type": "home",
-            "avg_price": 2.18,
-            "implied_pct": 42.8
+            "avg_price": 2.19,
+            "implied_pct": 43.0
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 3.79,
-            "implied_pct": 24.6
+            "avg_price": 3.85,
+            "implied_pct": 24.5
           }
         ],
         "totals": [
@@ -3111,29 +2447,29 @@
             "name": "Mais de 3.5 gols",
             "type": "over",
             "point": 3.5,
-            "avg_price": 1.95,
-            "implied_pct": 24.3
+            "avg_price": 1.96,
+            "implied_pct": 24.2
           },
           {
             "name": "Menos de 3.5 gols",
             "type": "under",
             "point": 3.5,
-            "avg_price": 1.83,
-            "implied_pct": 25.8
+            "avg_price": 1.82,
+            "implied_pct": 26.0
           },
           {
             "name": "Mais de 2.5 gols",
             "type": "over",
             "point": 2.5,
-            "avg_price": 1.39,
-            "implied_pct": 34.0
+            "avg_price": 1.4,
+            "implied_pct": 33.7
           },
           {
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 2.97,
-            "implied_pct": 15.9
+            "avg_price": 2.96,
+            "implied_pct": 16.0
           }
         ],
         "btts": []
@@ -3152,19 +2488,19 @@
           {
             "name": "Borussia Dortmund",
             "type": "home",
-            "avg_price": 2.51,
+            "avg_price": 2.53,
             "implied_pct": 37.2
           },
           {
             "name": "Inter Milan",
             "type": "away",
-            "avg_price": 2.5,
-            "implied_pct": 37.3
+            "avg_price": 2.52,
+            "implied_pct": 37.4
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 3.67,
+            "avg_price": 3.71,
             "implied_pct": 25.4
           }
         ],
@@ -3194,15 +2530,15 @@
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 2.73,
-            "implied_pct": 11.6
+            "avg_price": 2.79,
+            "implied_pct": 11.4
           },
           {
             "name": "Mais de 3.25 gols",
             "type": "over",
             "point": 3.25,
             "avg_price": 1.89,
-            "implied_pct": 16.7
+            "implied_pct": 16.8
           },
           {
             "name": "Menos de 3.25 gols",
@@ -3228,20 +2564,20 @@
           {
             "name": "Fenerbahce",
             "type": "away",
-            "avg_price": 2.33,
-            "implied_pct": 40.1
+            "avg_price": 2.34,
+            "implied_pct": 40.2
           },
           {
             "name": "LASK",
             "type": "home",
-            "avg_price": 2.72,
+            "avg_price": 2.75,
             "implied_pct": 34.2
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 3.63,
-            "implied_pct": 25.7
+            "avg_price": 3.68,
+            "implied_pct": 25.6
           }
         ],
         "totals": [
@@ -3249,8 +2585,8 @@
             "name": "Mais de 3.5 gols",
             "type": "over",
             "point": 3.5,
-            "avg_price": 2.16,
-            "implied_pct": 11.0
+            "avg_price": 2.17,
+            "implied_pct": 10.9
           },
           {
             "name": "Menos de 3.5 gols",
@@ -3264,14 +2600,14 @@
             "type": "over",
             "point": 2.5,
             "avg_price": 1.5,
-            "implied_pct": 15.8
+            "implied_pct": 15.9
           },
           {
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 2.56,
-            "implied_pct": 9.3
+            "avg_price": 2.61,
+            "implied_pct": 9.1
           },
           {
             "name": "Mais de 3.25 gols",
@@ -3318,19 +2654,19 @@
           {
             "name": "Lille",
             "type": "away",
-            "avg_price": 4.19,
+            "avg_price": 4.22,
             "implied_pct": 22.3
           },
           {
             "name": "VfB Stuttgart",
             "type": "home",
-            "avg_price": 1.69,
+            "avg_price": 1.71,
             "implied_pct": 55.2
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 4.15,
+            "avg_price": 4.19,
             "implied_pct": 22.5
           }
         ],
@@ -3339,7 +2675,7 @@
             "name": "Mais de 3.5 gols",
             "type": "over",
             "point": 3.5,
-            "avg_price": 2.11,
+            "avg_price": 2.12,
             "implied_pct": 15.0
           },
           {
@@ -3347,21 +2683,21 @@
             "type": "under",
             "point": 3.5,
             "avg_price": 1.7,
-            "implied_pct": 18.5
+            "implied_pct": 18.6
           },
           {
             "name": "Mais de 2.5 gols",
             "type": "over",
             "point": 2.5,
-            "avg_price": 1.47,
-            "implied_pct": 21.5
+            "avg_price": 1.48,
+            "implied_pct": 21.4
           },
           {
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 2.66,
-            "implied_pct": 11.9
+            "avg_price": 2.68,
+            "implied_pct": 11.8
           },
           {
             "name": "Mais de 3.25 gols",
@@ -3394,19 +2730,19 @@
           {
             "name": "Liverpool",
             "type": "home",
-            "avg_price": 1.46,
-            "implied_pct": 63.9
+            "avg_price": 1.47,
+            "implied_pct": 64.0
           },
           {
             "name": "Porto",
             "type": "away",
-            "avg_price": 5.85,
-            "implied_pct": 16.0
+            "avg_price": 5.93,
+            "implied_pct": 15.9
           },
           {
             "name": "Empate",
             "type": "draw",
-            "avg_price": 4.64,
+            "avg_price": 4.67,
             "implied_pct": 20.1
           }
         ],
@@ -3422,8 +2758,8 @@
             "name": "Menos de 2.5 gols",
             "type": "under",
             "point": 2.5,
-            "avg_price": 2.61,
-            "implied_pct": 9.1
+            "avg_price": 2.66,
+            "implied_pct": 8.9
           },
           {
             "name": "Mais de 3.5 gols",
@@ -3436,7 +2772,7 @@
             "name": "Menos de 3.5 gols",
             "type": "under",
             "point": 3.5,
-            "avg_price": 1.66,
+            "avg_price": 1.65,
             "implied_pct": 14.3
           },
           {
@@ -3458,7 +2794,7 @@
             "type": "over",
             "point": 3.0,
             "avg_price": 1.71,
-            "implied_pct": 13.8
+            "implied_pct": 13.9
           },
           {
             "name": "Menos de 3.0 gols",
